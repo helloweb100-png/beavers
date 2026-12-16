@@ -180,7 +180,7 @@
   const header = $('#hdr'), prog = $('#prog');
   const dotsEl = $('#dots');
   const dotLinks = dotsEl ? $$('a', dotsEl) : [];
-  const sectionIds = ['inicio', 'manifiesto', 'servicios', 'luz', 'proyectos', 'neon', 'proceso', 'escenarios', 'por-que', 'faq', 'contacto'];
+  const sectionIds = ['inicio', 'manifiesto', 'servicios', 'luz', 'proyectos', 'video', 'neon', 'proceso', 'escenarios', 'por-que', 'faq', 'contacto'];
   const sectionEls = sectionIds.map(function (id) { return document.getElementById(id); });
   const procViz = $('#procViz'), procSteps = $('#procSteps'), vizN = $('#vizN');
   const stepEls = procSteps ? $$('.step', procSteps) : [];
